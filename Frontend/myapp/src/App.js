@@ -3,7 +3,7 @@ import { useState, useEffect } from 'react';
 import './App.css';
 import axios from 'axios';
 
-const API_URL = 'http://127.0.0.1:8000/students';
+const API_URL = 'https://studentmanagementsystem-nk0v.onrender.com/students';
 
 function App() {
   const [students, setStudents] = useState([]);
